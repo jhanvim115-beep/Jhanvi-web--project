@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #eef2f7;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 400px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .card-btn {
+            padding: 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: black;
+            background: #f1f5f9;
+            transition: 0.2s;
+        }
+
+        .card-btn:hover {
+            background: #dbeafe;
+            transform: scale(1.05);
+        }
+
+        .icon {
+            font-size: 24px;
+            display: block;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>📊 Dashboard</h2>
+
+    <div class="grid">
+
+        <a href="addStudent.html" class="card-btn">
+            <span class="icon"><i class="bi bi-person-plus"></i></span>
+            Add
+        </a>
+
+        <a href="viewStudents" class="card-btn">
+            <span class="icon"><i class="bi bi-eye"></i></span>
+            View
+        </a>
+
+        <a href="updateStudent.html" class="card-btn">
+            <span class="icon"><i class="bi bi-pencil"></i></span>
+            Update
+        </a>
+
+        <a href="deleteStudent.html" class="card-btn">
+            <span class="icon"><i class="bi bi-trash"></i></span>
+            Delete
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>
